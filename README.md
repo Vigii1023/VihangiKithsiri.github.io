@@ -18,3 +18,6 @@ Review the skills list before publishing. Add repository links to project cards 
 5. Your site will be at `https://YOUR-GITHUB-USERNAME.github.io/` after deployment (may take a few minutes).
 
 Keep private data and confidential research material out of public repositories.
+
+
+Updated version: includes `vihangi-profile.webp` for the homepage portrait and an ivory/cream colour palette. Upload all files in this folder to the root of your existing GitHub repository, replacing the previous versions.
